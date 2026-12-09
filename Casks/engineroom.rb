@@ -1,7 +1,7 @@
 # Written by engineroom's release (scripts/release-tap.sh); edit that, not this file.
 cask "engineroom" do
-  version "0.2.1"
-  sha256 "2768055459ca02291ebfdc6d2c2fb72ab0cf0d443f24fde16f6941bec6e2be8e"
+  version "0.2.2"
+  sha256 "0059f4be4514ee56b2f94bba167c6ccbae0264c751126f72d407eaea9b634efe"
 
   url "https://github.com/KyleyHarris/engineroom/releases/download/v#{version}/engineroom-app-#{version}.zip"
   name "engineroom"
